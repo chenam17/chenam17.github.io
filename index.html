@@ -1,11 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Your Name</title>
-  </head>
-  <body>
-    <h1>Hi, I'm ____.</h1>
-  </body>
-</html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alice Chen · Computer Engineering at Michigan</title>
+  <meta name="description" content="Alice Chen, computer engineering student at the University of Michigan working on embedded firmware, autonomous robots, and health sensing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
+  <header class="site-header">
+    <a class="logo" href="#top">Alice Chen</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Intro: who you are and what you want -->
+    <section class="intro row" id="top">
+      <div class="intro-text">
+        <p class="eyebrow">Computer Engineering · University of Michigan · Class of 2029</p>
+        <h1>I build embedded systems for robots that work in the real world.</h1>
+        <p class="lede">
+          I'm Alice, a computer engineering student at Michigan. I write firmware and autonomy
+          code for things like a microplastic-collecting robot boat, a Mars habitat docking robot,
+          and a camera that reads your heart rate. I'm looking for embedded systems and robotics internships.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:chenam@umich.edu">Email me</a>
+          <a class="btn" href="resume.pdf">Resume (PDF)</a>
+          <a class="btn" href="https://www.linkedin.com/in/alice-chen-623153269/">LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- Optional hook: a tiny fake serial console. Everything it says is also on the page. -->
+      <aside class="console" aria-label="Interactive serial console (optional)">
+        <div class="console-bar">
+          <span class="led" id="led" aria-hidden="true"></span>
+          <span>uart0 · 115200 baud</span>
+        </div>
+        <pre class="console-out" id="console-out" aria-live="polite">alice@stm32:~$ hello
+Hi! Type a command below. Try: help</pre>
+        <form class="console-in" id="console-form" autocomplete="off">
+          <label for="console-input">alice@stm32:~$</label>
+          <input id="console-input" type="text" spellcheck="false" placeholder="help">
+        </form>
+      </aside>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid row">
+
+        <article class="card">
+          <p class="meta">SEA Lab, University of Michigan · Summer 2026</p>
+          <h3>MOLLUSCA: microplastic-removal robot</h3>
+          <p class="what">A robot that collects microplastics from water, built with collaborators at Cornell and Princeton.</p>
+          <p>I configured and tested ArduRover Python scripts for waypoint navigation and autonomous control over MAVLink telemetry on a BlueBoat surface vehicle. I also ran smoothed particle hydrodynamics simulations in SPHinXsys to pull particle-collection parameters from the robot's undulating plate.</p>
+          <p class="result"><strong>Result:</strong> I checked the simulated plate against physical tank tests, and I presented the research to 75+ K-12 educators at New York Sea Grant outreach workshops.</p>
+          <ul class="tags"><li>Python</li><li>MAVLink</li><li>ArduRover</li><li>SPHinXsys</li></ul>
+        </article>
+
+        <article class="card">
+          <p class="meta">MNI Lab, University of Michigan · Summer 2026</p>
+          <h3>Mediyoda: heart rate from XR eyewear</h3>
+          <p class="what">Measures your heart rate from video of your face, with no sensor touching your skin.</p>
+          <p>I fine-tuned a deep-learning remote photoplethysmography (rPPG) model on facial footage. Then I built an agreement-check workflow that compares its estimates against classical signal processing.</p>
+          <p class="result"><strong>Result:</strong> The estimates consistently landed within 10% of ground-truth BPM. I designed test cases across skin tone, motion, and facial movement to find where the model struggles.</p>
+          <ul class="tags"><li>Deep learning</li><li>rPPG</li><li>Signal processing</li><li>Python</li></ul>
+        </article>
+
+        <article class="card">
+          <p class="meta">Michigan Bioastronautics · Jan – May 2026</p>
+          <h3>Motor control for a Mars habitat docking robot</h3>
+          <p class="what">Firmware that lets a robot measure how fast its motors are spinning and talk to its main computer.</p>
+          <p>I wrote quadrature-encoder RPM and velocity estimation in C using time-delta sampling. I set up STM32 Nucleo pinouts to the motor drivers in STM32CubeMX and linked the STM32s to an NVIDIA Jetson over CAN bus.</p>
+          <p class="result"><strong>Result:</strong> Motor-control communication now runs between the Jetson and the microcontrollers. Type <code>rpm</code> in the console above to see a simulated version of the estimator.</p>
+          <ul class="tags"><li>C</li><li>STM32</li><li>CAN</li><li>NVIDIA Jetson</li></ul>
+        </article>
+
+        <article class="card">
+          <p class="meta">ELISA Lab, Oakland University · Summer 2024</p>
+          <h3>Self-parking autonomous vehicle</h3>
+          <p class="what">A ride-on car that parks itself.</p>
+          <p>I helped build the self-parking system in ROS and Python and configured a Unitree LiDAR for obstacle detection and navigation. I also programmed an Arduino Mega in C to receive ROS commands and drive the vehicle's motors.</p>
+          <p class="result"><strong>Result:</strong> The pipeline runs end to end: the LiDAR senses, ROS plans, and the Arduino drives.</p>
+          <ul class="tags"><li>ROS</li><li>Python</li><li>LiDAR</li><li>Arduino</li></ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Instructional Aide, ENGR 100: Self Driving Cars, Drones &amp; Beyond</h3>
+          <span class="date">Sept 2026 – Present</span>
+        </div>
+        <p class="meta">College of Engineering, University of Michigan</p>
+        <p>I lead weekly robotics labs for 25+ students. I troubleshoot Arduino hardware, embedded C, sensors, and system integration, and I mentor teams building autonomous systems.</p>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Embedded Systems Team Member, Bioastronautics &amp; Life Support Systems</h3>
+          <span class="date">Jan – May 2026</span>
+        </div>
+        <p class="meta">College of Engineering, University of Michigan</p>
+        <p>I wrote encoder-based RPM and velocity estimation firmware, configured STM32 pinouts in STM32CubeMX, and integrated the STM32s with an NVIDIA Jetson over CAN bus.</p>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Research Assistant, SEA Lab &amp; MNI Lab</h3>
+          <span class="date">May – Aug 2026</span>
+        </div>
+        <p class="meta">University of Michigan</p>
+        <p>I worked on marine robot autonomy and simulation for MOLLUSCA and on rPPG heart-rate estimation for Mediyoda. Details are in <a href="#projects">Projects</a>.</p>
+      </article>
+
+      <article class="job">
+        <div class="job-head">
+          <h3>Battery Production Intern</h3>
+          <span class="date">June – Aug 2024</span>
+        </div>
+        <p class="meta">TWIG Power, LLC · Novi, MI</p>
+        <p>I built and tested electric bike battery systems with wiring, crimping, and potting. I also helped with inventory tracking, documentation, and process improvement.</p>
+      </article>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="row about">
+        <div class="about-col">
+          <h3>Education</h3>
+          <p><strong>B.S.E. Computer Engineering</strong>, University of Michigan, expected May 2029</p>
+          <p class="muted">Coursework: Object-Oriented Programming (C++), Robotics Mechanisms, Discrete Math, Python Programming. In progress: Data Structures &amp; Algorithms, Digital Logic Design, Computer Science Pragmatics.</p>
+
+          <h3>Leadership</h3>
+          <ul class="plain">
+            <li><strong>Technical Development Officer</strong>, Society of Women Engineers (2025 – present)</li>
+            <li><strong>Mechanical Team Lead &amp; Board Officer</strong>, Novi FIRST Robotics. Mentored 20+ members and helped win 2 state championships</li>
+            <li><strong>Varsity Tennis Captain</strong> (2 years). 2024 Division 1 State Runner-Up, No. 1 Doubles</li>
+            <li><strong>Youth Soccer Referee</strong>, 200+ hours officiated since 2021</li>
+          </ul>
+        </div>
+
+        <div class="about-col">
+          <h3>Skills</h3>
+          <dl class="skills">
+            <dt>Languages</dt><dd>C, C++, Python, Java</dd>
+            <dt>Embedded</dt><dd>Verilog, STM32CubeMX, Arduino, CAN</dd>
+            <dt>Autonomy &amp; tools</dt><dd>ROS, LiDAR, MAVLink, GitHub, MATLAB, Fusion 360</dd>
+            <dt>Hardware</dt><dd>Assembly, pinout configuration, wiring &amp; crimping</dd>
+          </dl>
+
+          <h3>Ask me about</h3>
+          <ul class="tags"><li>AI consciousness</li><li>Arduino</li><li>FIRST Robotics</li><li>The Premier League</li><li>The Office</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: contact + resume -->
+  <footer id="contact">
+    <h2>Let's talk</h2>
+    <p>I'm happy to chat about internships, research, or robots.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:chenam@umich.edu">chenam@umich.edu</a>
+      <a class="btn" href="resume.pdf">Resume (PDF)</a>
+      <a class="btn" href="https://www.linkedin.com/in/alice-chen-623153269/">LinkedIn</a>
+    </div>
+    <p class="fine">© 2026 Alice Chen · Ann Arbor, MI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
