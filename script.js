@@ -32,13 +32,11 @@ const commands = {
   help: () =>
     "commands: whoami, projects, skills, rpm, led, ask, contact, resume, clear",
   whoami: () =>
-    "Alice Chen. Computer Engineering at U-M, class of 2029.\nEmbedded firmware, autonomy, and health sensing.",
+    "Alice Chen. Computer Engineering at U-M.\nEmbedded firmware, autonomy, and health sensing.",
   projects: () => {
     document.getElementById("projects").scrollIntoView();
-    return "MOLLUSCA        microplastic-removal robot (SEA Lab)\n" +
-           "Mediyoda        heart rate from XR eyewear (MNI Lab)\n" +
-           "Bioastronautics motor control for a Mars habitat robot\n" +
-           "Self-parking    autonomous ride-on vehicle (ELISA Lab)";
+    return "MOLLUSCA   microplastic-removal robot (SEA Lab)\n" +
+           "Mediyoda   heart rate from XR eyewear (MNI Lab)";
   },
   skills: () =>
     "C, C++, Python, Java | STM32, Arduino, CAN, Verilog | ROS, LiDAR, MAVLink",
